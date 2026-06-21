@@ -1,144 +1,87 @@
-# 💱 Currency Converter Website
+# 💱 Forexly Global
+<p align="center">
+  <img src="https://img.shields.io/badge/Deployed_on-Vercel-brightgreen?style=flat-square" alt="Vercel">
+  <img src="https://img.shields.io/badge/Analytics-Microsoft_Clarity-0078D4?style=flat-square&logo=microsoft" alt="Microsoft Clarity">
+</p>
 
- A modern, responsive **Currency Converter** web application that allows users to convert currencies like **USD, INR,  EUR, GBP** using real-time exchange rates.  
- Built with **HTML, CSS, and JavaScript**, featuring **Dark Mode**, **flag icons**, and a clean UI.
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-HTML5-orange.svg?style=flat-square" alt="HTML">
+  <img src="https://img.shields.io/badge/Language-CSS3-blue.svg?style=flat-square" alt="CSS">
+  <img src="https://img.shields.io/badge/Language-JavaScript-yellow.svg?style=flat-square" alt="JS">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License">
+  <img src="https://img.shields.io/github/last-commit/TScom-dew/forexlyglobal?style=flat-square" alt="Last Commit">
+</p>
+
+A modern, responsive **Currency Converter** web application that provides real-time exchange rates. Built to demonstrate API integration, asynchronous JavaScript, and clean UI/UX design.
 
 ---
 
-## 🚀 Live Demo
-### 🔗 https://forexlyglobal.vercel.app/
+## 🌐 Live Demo
+
+#### 🔗 [View Live Application](https://forexlyglobal.vercel.app/)
+---
+
+## ✨ Key Features
+* ⚡ **Real-time Conversion:** Fetches live rates via API.
+* 🌍 **Global Support:** Supports multiple international currencies.
+* 🌙 **Dark/Light Mode:** Toggle between themes for better accessibility.
+* 🏳️ **Dynamic Flags:** Automatic flag updates based on currency selection.
+* 📱 **Fully Responsive:** Optimized for mobile, tablet, and desktop.
+* 🔍 **SEO Optimized:** Semantic structure, meta tags, and FAQ schema.
+
+---
+
+
+## 📁 Project Structure
+
+```text
+forexlyglobal/
+├── index.html          // Main application page
+├── style.css           // Global styles
+├── index.js            // API & DOM Logic
+├── countryList.js      // Currency mapping
+├── privacyPolicy.html  // Privacy Policy page
+├── termsConditions.html// Terms & Conditions page
+├── codes.js            // Utility JS helper
+├── faq-schema.js       // FAQ SEO schema
+├── sitemap.xml         // SEO Sitemap
+└── robots.txt          // Crawler rules
+```
+
+---
+
+🎓 Learning Outcomes
+
+- API Handling: Mastering Fetch API and Async/Await patterns.
+- DOM Manipulation: Building dynamic user interfaces.
+- Modular Coding: Organizing logic for better maintainability.
+- SEO Best Practices: Implementing schema and meta tags for search engines.
 
 ---
 
 ## 📸 Preview
 ![Currency Converter Preview](preview.webp.png)  
 
-
 ---
-## ✨ Features
 
-- ⚡ Real-time currency conversion
-- 🌍 Supports multiple global currencies
-- 🌙 Dark / Light mode toggle
-- 📱 ully responsive design
-- 🚀 Fast performance (optimized DOM usage)
-- 🎨 Clean UI & UX
-- ♿ Accessible and SEO-friendly structure
+
+## ⚠️ Disclaimer
+
+This application is designed strictly for **educational and portfolio demonstration purposes**. It does not perform actual financial transactions, nor does it provide authorized financial or investment advice. All currency exchange rates are retrieved from public APIs for simulation and are not intended for real-world trading or commercial use.
 
 
 ---
 
-## 🛠️  Tech Stack
 
--🧱 **HTML5** – Semantic structure  
--🎨 **CSS3** – Modern styling & dark mode  
--⚙️ **JavaScript (ES6+)** – DOM manipulation & API handling  
--🌐 **Currency API** – Real-time exchange rates  
--🏳️ **Flags API** – Country flags  
+## 🙌 Feedback & Support
+Suggestions and feedback are always welcome! Feel free to open an issue or connect with me if you have any questions.
 
 
 ---
 
-## 🗂️ Project Structure
-
-```text
-currency-converter/
-│
-├── index.html                 # Main application page
-├── style.css                  # Global styles (UI, dark mode, layout)
-├── index.js                   # Main JavaScript logic (DOM, API, events)
-├── countryList.js             # Currency → Country code mapping
-├── README.md                  # Project documentation
-│
-├── assets/
-│   ├── pages/
-│   │   ├── privacyPolicy.html     # Privacy Policy page
-│   │   └── termsConditions.html   # Terms & Conditions page
-│   │
-│   ├── scripts/
-│   │   ├── codes.js               # Extra helper / utility JS
-│   │   └── faq-schema.js          # FAQ schema (SEO – JSON-LD)
-│   │
-│   └── images/
-│       └── flags/                # Optional: local flag images (future use)
-
-```
-
-### ⚙️ How It Works
-
-➤ ✍️ User enters an amount <br>
-➤ 🔽 Selects From and To currencies <br>
-➤ 🌐 App fetches live exchange rate from API  <br>
-➤ 📊 Converted value is displayed instantly <br>
-➤ 🏳️ Flag icons update dynamically <br>
-
-
-###  🔌 API Used
-##### 💱 Currency API
-🔗 https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api
-
-### 🏳️ Flags API
-🔗 https://flagsapi.com
-
-
-### 🧠 Key JavaScript Concepts Used
-
-➤ 🧩 DOM Manipulation <br>
-➤ 🎧 Event Listeners<br>
-➤ 🌐 Fetch API & Async/Await<br>
-➤ 📝 Template Literals<br>
-➤ ❗ Error Handling<br>
-➤ 🔀 Conditional Rendering<br>
-➤ 📦 Modular Code Structure<br>
-
-### 🔐 Privacy & Terms
-
-➤ 🔒 No personal data is collected<br>
-➤ 🍪 No cookies or trackers used<br>
-➤ 📡 API data is used only for display purposes<br>
-➤ 📘 For educational & informational use only<br>
-
-### 🔍 SEO Optimizations
-
-➤ 🧠 Semantic HTML tags<br>
-➤ 🏷️ Meta tags for search engines<br>
-➤ ✍️ Meaningful text content<br>
-➤ ⚡ Fast load performance<br>
-➤ 📱 Mobile-friendly layout<br>
-
-
-### 🚧 Future Improvements
-
-➤ 📶 Offline support<br>
-➤ 📈 Currency history charts<br>
-➤ ⭐ Favorite currencies<br>
-➤ 🔄 Swap currency button<br>
-➤ ✅ Better form validation<br>
-
-
-
-### 👨‍💻 Author
-##### ✨ Ashlok Kumar
-
-###### Frontend Developer | JavaScript Enthusiast
-
-🌐 GitHub: https://github.com/TScom-dew/ <br>
-🌐 Portfolio: https://my-portfolio-dun-one-65.vercel.app/<br>
-
-
-### 📜 License
-
-© 2026 Ashlok Kumar. All rights reserved.<br>
-This project is for learning and demonstration purposes.
-
-
-
-<div align="center">
- 
-  ## ❤️ Acknowledgements <br>
-🌐 **Currency API** – Fawaz Ahmed <br>  
-🏳️ **Flags API**  <br>
-🤝 **Open-source community**<br>
-
-</div>
-
+<p align="center">
+Made with ❤️ by <a href="https://github.com/TScom-dew">TScom-dew</a>
+</p>
+<p align="center">
+ Happy Coding! ❤️
+</p>
