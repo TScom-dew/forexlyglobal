@@ -1,0 +1,214 @@
+/* =====================================================
+   DARK MODE - COMPLETE THEME
+===================================================== */
+
+/* Default light theme */
+body {
+    color-scheme: light;
+}
+
+/* Dark Theme Variables */
+body.dark {
+    color-scheme: dark;
+
+    --page-bg: linear-gradient(135deg, #100d20, #19132e);
+
+    --surface: #1a1530;
+    --surface-secondary: #241d3b;
+
+    --text-primary: #f1f0f7;
+    --text-secondary: #c5bfd5;
+    --text-light: #ffffff;
+
+    --border: #3c3155;
+
+    --primary: #8b5cf6;
+    --primary-dark: #17102e;
+    --primary-light: #a78bfa;
+
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.4);
+
+    background: var(--page-bg);
+    color: var(--text-primary);
+}
+
+
+/* Header */
+body.dark .main-header {
+    background: #17102e;
+    border-bottom: 1px solid #30234d;
+}
+
+body.dark .main-nav {
+    background: #17102e;
+}
+
+body.dark .main-nav ul li a {
+    color: #e5def5;
+}
+
+body.dark .main-nav ul li a:hover {
+    color: #a78bfa;
+}
+
+body.dark .header-actions .toggle {
+    border-color: #65518d;
+    color: #e5def5;
+}
+
+body.dark .header-actions .toggle:hover {
+    background: #4c3283;
+    border-color: #8b5cf6;
+}
+
+
+/* Hero Section */
+body.dark .hero {
+    background:
+        radial-gradient(circle at 88% 35%,
+            #51447b 0 2px,
+            transparent 3px) 0 0 / 15px 15px,
+        linear-gradient(110deg, #251d40, #30264d);
+
+    border-color: #44375f;
+    box-shadow: var(--shadow);
+}
+
+body.dark .hero h1,
+body.dark .hero h2 {
+    color: #d9caff;
+}
+
+body.dark .hero p {
+    color: #d0c8e2;
+}
+
+body.dark .hero-icon {
+    color: #a78bfa;
+}
+
+
+/* Converter */
+body.dark .converter {
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+body.dark .converter-heading {
+    background: #24164a;
+    color: #ffffff;
+}
+
+
+/* Form Labels */
+body.dark .amount p,
+body.dark .from p,
+body.dark .to p {
+    color: var(--text-secondary);
+}
+
+
+/* Amount Input */
+body.dark .myform input {
+    background: var(--surface-secondary);
+    border-color: var(--border);
+    color: var(--text-primary);
+}
+
+body.dark .myform input::placeholder {
+    color: #9388aa;
+}
+
+body.dark .myform input:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.15);
+}
+
+
+/* Currency Dropdown */
+body.dark .select-container {
+    background: var(--surface-secondary);
+    border-color: var(--border);
+}
+
+body.dark .select-container:focus-within {
+    border-color: #a78bfa;
+}
+
+body.dark .select-container select {
+    color: var(--text-primary);
+}
+
+body.dark .select-container select option {
+    background: #241d3b;
+    color: #ffffff;
+}
+
+body.dark .dropdown>i {
+    color: #a78bfa;
+}
+
+
+/* Exchange Result */
+body.dark .msg {
+    background: #2a1848;
+    border-color: #44316d;
+    color: #d4c1ff;
+}
+
+
+/* Buttons */
+body.dark .myform button {
+    background: linear-gradient(135deg, #7041c7, #315fca);
+    color: #ffffff;
+}
+
+body.dark .myform button:hover {
+    box-shadow: 0 6px 18px rgba(139, 92, 246, 0.3);
+}
+
+
+/* Footer */
+body.dark .footer {
+    background: var(--surface);
+    border: 1px solid #30234d;
+    box-shadow: var(--shadow);
+}
+
+body.dark .footer h2 {
+    color: #cdb7ff;
+}
+
+body.dark .footer p,
+body.dark .footer a {
+    color: var(--text-secondary);
+}
+
+body.dark .footer a:hover {
+    color: #a78bfa;
+}
+
+body.dark .footer .greeting {
+    border-color: var(--border);
+    color: #aaa0bd;
+}
+
+
+/* Smooth Theme Transition */
+.main-header,
+.hero,
+.converter,
+.converter-heading,
+.converter-body,
+.myform input,
+.select-container,
+.msg,
+.footer {
+    transition:
+        background 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}

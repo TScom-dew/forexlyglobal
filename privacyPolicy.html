@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Privacy Policy | Global Currency Converter</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Read the Privacy Policy of Global Currency Converter to understand how information, browser storage, and third-party exchange rate APIs are handled.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Global Currency Converter">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#4a00e0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="image/logo.webp">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title"
+        content="Privacy Policy | Global Currency Converter">
+    <meta property="og:description"
+        content="Learn how Global Currency Converter handles information, browser storage, and third-party exchange rate APIs.">
+    <meta property="og:url" content="YOUR_PRIVACY_PAGE_URL">
+    <meta property="og:image" content="https://forexlyglobal.vercel.app/image/logo">
+    <meta property="og:site_name" content="Global Currency Converter">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title"
+        content="Privacy Policy | Global Currency Converter">
+    <meta name="twitter:description"
+        content="Learn about privacy, browser storage, and third-party API usage on Global Currency Converter.">
+    <meta name="twitter:image" content="https://forexlyglobal.vercel.app/image/logo">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://forexlyglobal.vercel.app/privacyPolicy.html">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Theme variables */
+        :root {
+            color-scheme: light;
+
+            --page-bg: #f3eaff;
+            --surface: #ffffff;
+            --text-primary: #25213a;
+            --text-secondary: #55516a;
+            --heading: #4a00e0;
+            --border: #e5def2;
+            --shadow: 0 10px 30px rgba(35, 15, 70, 0.12);
+            --button-bg: linear-gradient(135deg, #6a11cb, #2575fc);
+        }
+
+        body.dark {
+            color-scheme: dark;
+
+            --page-bg: #130b20;
+            --surface: #21152f;
+            --text-primary: #f5efff;
+            --text-secondary: #c8bdd8;
+            --heading: #cdb7ff;
+            --border: #40304f;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            --button-bg: linear-gradient(135deg, #9b5cff, #6a4cff);
+        }
+
+        body {
+            min-height: 100vh;
+            width: 100%;
+            padding: 1.5rem;
+
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+
+            background: var(--page-bg);
+            color: var(--text-primary);
+
+            transition:
+                background 0.3s ease,
+                color 0.3s ease;
+        }
+
+        .page-wrapper {
+            width: 100%;
+            max-width: 900px;
+        }
+
+        /* Top navigation */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .page-label {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .page-label i {
+            margin-right: 5px;
+        }
+
+        /* Theme button */
+        .theme-btn {
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border: 1px solid var(--border);
+            border-radius: 50%;
+
+            background: var(--surface);
+            color: var(--text-primary);
+
+            font-size: 1.1rem;
+            cursor: pointer;
+
+            transition: transform 0.3s ease;
+        }
+
+        .theme-btn:hover {
+            transform: rotate(15deg);
+        }
+
+        /* Main policy container */
+        .policy-container {
+            width: 100%;
+            padding: 2rem;
+
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 1.3rem;
+
+            box-shadow: var(--shadow);
+
+            transition:
+                background 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+        .policy-container h1 {
+            color: var(--heading);
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Last updated */
+        .last-updated {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-bottom: 1.8rem;
+        }
+
+        .last-updated i {
+            margin-right: 5px;
+        }
+
+        /* Policy sections */
+        .policy-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .policy-section h2 {
+            color: var(--heading);
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .policy-section p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        /* Back button */
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+
+            margin-top: 0.5rem;
+            padding: 0.75rem 1.2rem;
+
+            background: var(--button-bg);
+            color: #ffffff;
+
+            border: none;
+            border-radius: 0.6rem;
+
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+
+            transition:
+                transform 0.2s ease,
+                opacity 0.2s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        .page-footer {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            margin-top: 1.2rem;
+        }
+
+        /* Accessibility */
+        button:focus-visible,
+        a:focus-visible {
+            outline: 3px solid #8e6bff;
+            outline-offset: 3px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+
+            .policy-container {
+                padding: 1.5rem 1.2rem;
+                border-radius: 1rem;
+            }
+
+            .policy-container h1 {
+                font-size: 1.6rem;
+            }
+
+            .policy-section h2 {
+                font-size: 1.05rem;
+            }
+
+            .policy-section p {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 350px) {
+            body {
+                padding: 0.5rem;
+            }
+
+            .policy-container {
+                padding: 1.2rem 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+
+        <!-- Top bar -->
+        <div class="top-bar">
+
+            <span class="page-label">
+                <i class="fa-solid fa-shield-halved"></i>
+                Privacy Information
+            </span>
+
+            <button
+                type="button"
+                class="theme-btn"
+                id="theme-toggle"
+                aria-label="Switch to dark theme"
+                title="Toggle theme">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Main content -->
+        <main class="policy-container">
+
+            <h1>Privacy Policy</h1>
+
+            <p class="last-updated">
+                <i class="fa-regular fa-calendar"></i>
+                Last Updated: 11 December 2026
+            </p>
+
+            <section class="policy-section">
+
+                <h2>1. Introduction</h2>
+
+                <p>
+                    Welcome to Global Currency Converter. Your privacy is
+                    important to us. This Privacy Policy explains how
+                    information is handled when you access or use this
+                    website.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>2. Information We Collect</h2>
+
+                <p>
+                    This website does not require users to create an
+                    account or submit personal information such as names,
+                    email addresses, phone numbers, or payment details.
+                    We do not intentionally collect personal information
+                    through the currency conversion feature.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>3. How the Website Works</h2>
+
+                <p>
+                    The currency converter primarily performs conversion
+                    operations in the user's browser using JavaScript.
+                    It may request exchange rate information from
+                    publicly available third-party APIs to display
+                    currency conversion results.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>4. Third-Party APIs</h2>
+
+                <p>
+                    This website may communicate with external API
+                    providers to retrieve exchange rate information.
+                    These providers may process technical information,
+                    such as IP addresses or request metadata, according
+                    to their own privacy policies. We do not control
+                    their data collection or handling practices.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>5. Cookies and Browser Storage</h2>
+
+                <p>
+                    This website does not intentionally use advertising
+                    or tracking cookies. However, browser storage such
+                    as localStorage may be used to remember user
+                    preferences, including the selected light or dark
+                    theme. This information is stored locally in the
+                    user's browser.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>6. Analytics and Advertising</h2>
+
+                <p>
+                    We do not currently use analytics tools, tracking
+                    scripts, or advertising pixels on this website.
+                    If these services are introduced in the future,
+                    this Privacy Policy will be updated accordingly.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>7. Data Sharing</h2>
+
+                <p>
+                    We do not sell or rent users' personal information.
+                    The website itself does not intentionally share
+                    personal information with third parties. However,
+                    external API providers and website hosting services
+                    may process technical information as necessary to
+                    provide their services.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>8. External Links</h2>
+
+                <p>
+                    This website may contain links to external websites
+                    or services. We are not responsible for the privacy
+                    practices, content, or policies of those external
+                    websites. Users should review their privacy policies
+                    before sharing any information.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>9. Children's Privacy</h2>
+
+                <p>
+                    This website is not designed to collect personal
+                    information from children. Since the currency
+                    converter does not require account registration
+                    or personal information submission, users can
+                    access its basic functionality without providing
+                    such details.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>10. Changes to This Privacy Policy</h2>
+
+                <p>
+                    We may update this Privacy Policy from time to time
+                    to reflect changes in website functionality,
+                    technology, or applicable requirements. Any
+                    updates will be published on this page along with
+                    a revised last-updated date.
+                </p>
+
+            </section>
+
+            <section class="policy-section">
+
+                <h2>11. Contact</h2>
+
+                <p>
+                    If you have questions or concerns regarding this
+                    Privacy Policy, you can contact the website creator
+                    through the contact information available on the
+                    main website.
+                </p>
+
+            </section>
+
+            <!-- Back to home -->
+            <a href="index.html" class="back-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Home
+            </a>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            <p>
+                &copy; 2026 Global Currency Converter.
+                All rights reserved.
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- Theme functionality -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const themeBtn = document.getElementById("theme-toggle");
+            const themeIcon = themeBtn.querySelector("i");
+
+            const themeMeta = document.querySelector(
+                'meta[name="theme-color"]'
+            );
+
+            // Apply theme
+            function applyTheme(theme) {
+
+                const isDark = theme === "dark";
+
+                document.body.classList.toggle("dark", isDark);
+
+                themeIcon.className = isDark
+                    ? "fa-solid fa-sun"
+                    : "fa-solid fa-moon";
+
+                themeBtn.setAttribute(
+                    "aria-label",
+                    isDark
+                        ? "Switch to light theme"
+                        : "Switch to dark theme"
+                );
+
+                if (themeMeta) {
+                    themeMeta.setAttribute(
+                        "content",
+                        isDark ? "#130b20" : "#4a00e0"
+                    );
+                }
+            }
+
+            // Read saved theme
+            let savedTheme = "light";
+
+            try {
+                savedTheme = localStorage.getItem("theme") || "light";
+            } catch (error) {
+                console.warn("Could not access saved theme preference.");
+            }
+
+            applyTheme(savedTheme);
+
+            // Theme toggle button
+            themeBtn.addEventListener("click", () => {
+
+                const isDark =
+                    document.body.classList.contains("dark");
+
+                const newTheme = isDark ? "light" : "dark";
+
+                applyTheme(newTheme);
+
+                try {
+                    localStorage.setItem("theme", newTheme);
+                } catch (error) {
+                    console.warn("Could not save theme preference.");
+                }
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>

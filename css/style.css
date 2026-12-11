@@ -1,0 +1,1074 @@
+/* =====================================================
+   1. GLOBAL RESET & VARIABLES
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Typography */
+    --font-primary: 'Poppins', Arial, sans-serif;
+
+    --font-sm: 0.875rem;
+    --font-md: 1rem;
+    --font-lg: 1.25rem;
+
+    --header-title-font-size: clamp(1.1rem, 3vw, 2rem);
+    --header-title-font-weight: 800;
+
+    /* Primary Colors */
+    --primary: #2563eb;
+    --primary-dark: #080d6e;
+    --primary-light: #5393d4;
+
+    /* Background Colors */
+    --page-bg: linear-gradient(120deg, #83afdc, #5393d4 , #1842c0);
+    --surface: #ffffff;
+    --surface-secondary: #f3f6fc;
+
+    /* Text Colors */
+    --text-primary: #172554;
+    --text-secondary: #555b6e;
+    --text-light: #ffffff;
+
+    /* Borders & Shadows */
+    --border: #dce3ed;
+    --shadow: 0 8px 24px rgba(15, 23, 42, 0.10);
+    --shadow-hover: 0 12px 28px rgba(15, 23, 42, 0.16);
+
+    /* Common */
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1.5rem;
+
+    --transition: 0.3s ease;
+}
+
+
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: var(--font-primary);
+    background-attachment: fixed;
+    color: var(--text-primary);
+
+    background: var(--page-bg);
+
+    transition:
+        background var(--transition),
+        color var(--transition);
+}
+
+
+.space-bar{
+    height: 5rem;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* =====================================================
+   2. HEADER
+===================================================== */
+
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    padding: 1rem 0;
+
+    background: var(--primary-dark);
+    color: var(--text-light);
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+
+.main-header .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+}
+
+
+/* Header Title */
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-width: 0;
+}
+
+.header-title .logo i {
+    font-size: var(--header-title-font-size);
+    color: var(--text-light);
+}
+
+.header-title .title h1 {
+    font-size: var(--header-title-font-size);
+    font-weight: var(--header-title-font-weight);
+    color: var(--text-light);
+    white-space: nowrap;
+}
+
+.header-title .title h1 span {
+    color: var(--primary-light);
+}
+
+
+/* Header Actions */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.main-nav ul li {
+    list-style: none;
+}
+
+.main-nav ul li a {
+    position: relative;
+
+    color: var(--text-light);
+    font-size: var(--font-md);
+    font-weight: 500;
+
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+.main-nav ul li a:hover {
+    color: var(--primary-light);
+}
+
+.main-nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--primary-light);
+    transition: width var(--transition);
+}
+
+.main-nav ul li a:hover::after {
+    width: 100%;
+}
+
+
+/* Theme & Menu Buttons */
+
+.header-actions .toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: var(--radius-md);
+
+    background: transparent;
+    color: var(--text-light);
+
+    font-size: 1.1rem;
+
+    transition: all var(--transition);
+}
+
+.header-actions .toggle:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+#toggle-menu {
+    display: none;
+}
+
+
+/* =====================================================
+   3. MAIN CONTENT
+===================================================== */
+
+main {
+    width: 100%;
+    padding: 1px 0;
+}
+
+
+/* =====================================================
+   4. HERO SECTION
+===================================================== */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    gap: 2rem;
+
+    margin: 2rem auto;
+    padding: 2.5rem 4%;
+
+    width: calc(100% - 2rem);
+    max-width: 1400px;
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 28px;
+
+    background:
+        radial-gradient(circle at 88% 35%,
+            #b8d5ff 0 2px,
+            transparent 3px) 0 0 / 15px 15px,
+        linear-gradient(110deg, #e5efff, #f8fbff);
+
+    box-shadow: var(--shadow);
+}
+
+.hero-icon {
+    flex-shrink: 0;
+
+    font-size: clamp(3.5rem, 8vw, 5.6rem);
+    font-weight: 700;
+
+    color: #1261c9;
+}
+
+.hero h1,
+.hero h2 {
+    margin-bottom: 0.875rem;
+
+    font-size: clamp(1.75rem, 4vw, 2.875rem);
+    font-weight: 800;
+
+    color: #0b367d;
+}
+
+.hero p {
+    max-width: 780px;
+
+    font-size: 1.05rem;
+    line-height: 1.7;
+
+    color: #203b63;
+}
+
+
+/* =====================================================
+   5. CURRENCY CONVERTER
+===================================================== */
+
+.converter {
+    width: calc(100% - 2rem);
+    max-width: 900px;
+
+    margin: 2rem auto;
+
+    overflow: hidden;
+
+    border-radius: var(--radius-lg);
+
+    background: var(--surface);
+    box-shadow: var(--shadow);
+
+    transition: background var(--transition);
+}
+
+
+/* Converter Heading */
+
+.converter .converter-heading {
+    padding: 1.2rem;
+
+    background: var(--primary-dark);
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: clamp(1.2rem, 3vw, 1.75rem);
+    font-weight: 700;
+}
+
+
+/* Converter Body */
+
+.converter-body {
+    padding: 2rem;
+}
+
+
+/* =====================================================
+   6. FORM
+===================================================== */
+
+.myform {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+
+/* Amount Input */
+
+.amount p,
+.from p,
+.to p {
+    margin-bottom: 0.5rem;
+
+    color: var(--text-secondary);
+
+    font-weight: 600;
+}
+
+.myform input {
+    width: 100%;
+    height: 3.2rem;
+
+    padding: 0 1rem;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    background: var(--surface);
+    color: var(--text-primary);
+
+    font-size: 1rem;
+
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.myform input:focus {
+    outline: none;
+
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+/* =====================================================
+   7. CURRENCY DROPDOWN
+===================================================== */
+
+.dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1.5rem;
+}
+
+.dropdown .from,
+.dropdown .to {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* Swap Icon */
+
+.dropdown>i {
+    flex-shrink: 0;
+
+    margin-top: 1.5rem;
+
+    color: var(--primary);
+    font-size: 1.5rem;
+
+    cursor: pointer;
+
+    transition: transform var(--transition);
+}
+
+.dropdown>i:hover {
+    transform: rotate(180deg);
+}
+
+
+/* Select Container */
+
+.select-container {
+    display: flex;
+    align-items: center;
+
+    gap: 0.6rem;
+
+    width: 100%;
+    min-height: 3.2rem;
+
+    padding: 0.5rem 0.75rem;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    background: var(--surface-secondary);
+
+    transition: border-color var(--transition);
+}
+
+.select-container:focus-within {
+    border-color: var(--primary);
+}
+
+.select-container img {
+    width: 2rem;
+    height: auto;
+
+    flex-shrink: 0;
+
+    border-radius: 4px;
+}
+
+.select-container select {
+    width: 100%;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+    color: var(--text-primary);
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.select-container select option {
+    background: var(--surface);
+    color: var(--text-primary);
+}
+
+
+/* =====================================================
+   8. EXCHANGE RESULT
+===================================================== */
+
+.msg {
+    padding: 1rem;
+
+    border: 1px solid #dbeafe;
+    border-radius: var(--radius-md);
+
+    background: #eff6ff;
+    color: #1d4ed8;
+
+    text-align: center;
+
+    font-size: 1.05rem;
+    font-weight: 700;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   9. BUTTONS
+===================================================== */
+
+.myform button {
+    width: 100%;
+    min-height: 3.2rem;
+
+    padding: 0.7rem 1rem;
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #ffffff;
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        opacity var(--transition);
+}
+
+.myform button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px rgba(37, 117, 252, 0.35);
+}
+
+.myform button:active {
+    transform: translateY(0);
+}
+
+.myform button:focus-visible,
+.header-actions button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+
+/* =====================================================
+   10. FOOTER
+===================================================== */
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 1.5rem;
+
+    width: calc(100% - 2rem);
+    max-width: 1400px;
+
+    margin: 2rem auto 1rem;
+    padding: 2rem;
+
+    border-radius: var(--radius-lg);
+
+    background: var(--surface);
+    box-shadow: var(--shadow);
+
+    transition: background var(--transition);
+}
+
+
+/* Footer Headings */
+
+.footer h2 {
+    margin-bottom: 0.75rem;
+
+    color: #4a00e0;
+
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+
+/* Footer Text & Links */
+
+.footer p,
+.footer a {
+    color: var(--text-secondary);
+
+    font-size: 0.9rem;
+    line-height: 1.7;
+
+    text-decoration: none;
+}
+
+.footer a {
+    display: inline-block;
+
+    transition:
+        color var(--transition),
+        transform var(--transition);
+}
+
+.footer a:hover {
+    color: var(--primary);
+    transform: translateX(3px);
+}
+
+.footer li {
+    margin-bottom: 0.4rem;
+    list-style: none;
+}
+
+.footer i {
+    margin-right: 0.35rem;
+    font-size: 0.8rem;
+}
+
+
+/* SEO Section */
+
+.footer .footer-seo {
+    grid-column: 1 / -1;
+}
+
+
+/* Copyright Section */
+
+.footer .greeting {
+    grid-column: 1 / -1;
+
+    margin-top: 0.5rem;
+    padding-top: 1rem;
+
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+
+    font-size: 0.85rem;
+}
+
+
+/* =====================================================
+   11. DARK THEME
+===================================================== */
+
+body.dark {
+    --page-bg: #100d20;
+
+    --surface: #1a1530;
+    --surface-secondary: #241d3b;
+
+    --text-primary: #f1f0f7;
+    --text-secondary: #c5bfd5;
+    --text-light: #ffffff;
+
+    --border: #3c3155;
+
+    background: var(--page-bg);
+    color: var(--text-primary);
+}
+
+
+/* Dark Hero */
+
+body.dark .hero {
+    background:
+        radial-gradient(circle at 88% 35%,
+            #51447b 0 2px,
+            transparent 3px) 0 0 / 15px 15px,
+        linear-gradient(110deg, #251d40, #30264d);
+
+    border-color: #44375f;
+}
+
+body.dark .hero h1,
+body.dark .hero h2 {
+    color: #d9caff;
+}
+
+body.dark .hero p {
+    color: #d0c8e2;
+}
+
+body.dark .hero-icon {
+    color: #a78bfa;
+}
+
+
+/* Dark Converter */
+
+body.dark .converter {
+    background: var(--surface);
+}
+
+body.dark .converter .converter-heading {
+    background: #24164a;
+}
+
+body.dark .amount p,
+body.dark .from p,
+body.dark .to p {
+    color: var(--text-secondary);
+}
+
+body.dark .myform input {
+    background: var(--surface-secondary);
+    border-color: var(--border);
+    color: var(--text-primary);
+}
+
+body.dark .select-container {
+    background: var(--surface-secondary);
+    border-color: var(--border);
+}
+
+body.dark .select-container select {
+    color: var(--text-primary);
+}
+
+body.dark .select-container select option {
+    background: #241d3b;
+    color: #ffffff;
+}
+
+body.dark .dropdown>i {
+    color: #a78bfa;
+}
+
+body.dark .msg {
+    background: #2a1848;
+    border-color: #44316d;
+    color: #cdb7ff;
+}
+
+
+/* Dark Footer */
+
+body.dark .footer {
+    background: var(--surface);
+}
+
+body.dark .footer h2 {
+    color: #cdb7ff;
+}
+
+body.dark .footer p,
+body.dark .footer a {
+    color: var(--text-secondary);
+}
+
+body.dark .footer a:hover {
+    color: #a78bfa;
+}
+
+body.dark .footer .greeting {
+    border-color: var(--border);
+}
+
+
+/* =====================================================
+   12. TABLET RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .main-header .container {
+        width: 94%;
+    }
+
+    .header-actions {
+        gap: 0.75rem;
+    }
+
+    .main-nav ul {
+        gap: 0.8rem;
+    }
+
+    .hero {
+        gap: 1.5rem;
+    }
+
+    .converter-body {
+        padding: 1.75rem;
+    }
+
+    .footer {
+        padding: 1.5rem;
+        gap: 1.2rem;
+    }
+
+}
+
+
+/* =====================================================
+   13. MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    /* Header */
+
+    .main-header {
+        padding: 0.8rem 0;
+    }
+
+    .main-header .container {
+        width: 94%;
+    }
+
+    .header-title {
+        gap: 0.4rem;
+    }
+
+    .header-title .title h1 {
+        font-size: clamp(1rem, 4.5vw, 1.3rem);
+        white-space: normal;
+    }
+
+    .header-title .logo i {
+        font-size: 1.4rem;
+    }
+
+    .header-actions {
+        gap: 0.5rem;
+    }
+
+    .header-actions .toggle {
+        width: 2.2rem;
+        height: 2.2rem;
+
+        padding: 0;
+
+        font-size: 1rem;
+    }
+
+    #toggle-menu {
+        display: flex;
+    }
+
+
+    /* Mobile Navigation */
+
+    .main-nav {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        padding: 1rem;
+
+        background: var(--primary-dark);
+
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .main-nav.active {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+    }
+
+    .main-nav ul li {
+        padding: 0.8rem;
+        text-align: center;
+    }
+
+    .main-nav ul li a {
+        display: block;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        flex-direction: column;
+
+        gap: 1rem;
+
+        width: calc(100% - 1rem);
+
+        margin: 1rem auto;
+        padding: 1.5rem 1.2rem;
+
+        text-align: center;
+        border-radius: var(--radius-lg);
+    }
+
+    .hero-icon {
+        font-size: 3.5rem;
+    }
+
+    .hero h1,
+    .hero h2 {
+        font-size: 1.7rem;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+
+    /* Converter */
+
+    .converter {
+        width: calc(100% - 1rem);
+
+        margin: 1.5rem auto;
+
+        border-radius: 1.2rem;
+    }
+
+    .converter .converter-heading {
+        padding: 1rem 0.6rem;
+
+        font-size: 1.2rem;
+    }
+
+    .converter-body {
+        padding: 1.2rem;
+    }
+
+    .myform {
+        gap: 1rem;
+    }
+
+    .myform input {
+        height: 2.8rem;
+    }
+
+
+    /* Currency Dropdown */
+
+    .dropdown {
+        flex-direction: column;
+        gap: 0.7rem;
+    }
+
+    .dropdown .from,
+    .dropdown .to {
+        width: 100%;
+    }
+
+    .dropdown>i {
+        margin: 0.2rem 0;
+
+        transform: rotate(90deg);
+    }
+
+    .dropdown>i:hover {
+        transform: rotate(270deg);
+    }
+
+    .select-container {
+        min-height: 3rem;
+        width: 100%;
+    }
+
+
+    /* Buttons */
+
+    .myform button {
+        min-height: 2.9rem;
+        font-size: 0.95rem;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        grid-template-columns: 1fr;
+
+        width: calc(100% - 1rem);
+
+        margin: 1.5rem auto 0.5rem;
+        padding: 1.4rem;
+
+        gap: 1.5rem;
+
+        border-radius: 1.2rem;
+    }
+
+    .footer .footer-seo,
+    .footer .footer-project-link,
+    .footer .footer-social-link,
+    .footer .legal-section,
+    .footer .greeting {
+        grid-column: 1 / -1;
+        text-align: left;
+    }
+
+    .footer .greeting {
+        text-align: center;
+    }
+
+    .footer h2 {
+        font-size: 1.05rem;
+    }
+
+    .footer p,
+    .footer a {
+        font-size: 0.875rem;
+    }
+
+}
+
+
+/* =====================================================
+   14. SMALL MOBILE DEVICES
+===================================================== */
+
+@media (max-width: 360px) {
+
+    .header-title .title h1 {
+        font-size: 0.95rem;
+    }
+
+    .header-actions {
+        gap: 0.35rem;
+    }
+
+    .header-actions .toggle {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .converter-body {
+        padding: 1rem;
+    }
+
+    .hero h1,
+    .hero h2 {
+        font-size: 1.45rem;
+    }
+
+    .footer {
+        padding: 1rem;
+    }
+
+}
+
+
+/* =====================================================
+   15. REDUCED MOTION ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}

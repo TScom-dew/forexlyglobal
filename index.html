@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Convert currencies from around the world using live exchange rates. Support for more than 160 international currencies.">
+
+    <meta name="author" content="Ashlok Kumar">
+
+    <title>Global Currency Converter</title>
+
+
+    <meta
+    name="keywords"
+    content="Global Currency Converter, Currency Converter, Live Exchange Rates, USD to INR, INR to USD, Currency Exchange, International Currency Converter"
+    >
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="language" content="English">
+
+    <!-- icon -->
+    <link rel="icon" type="image/png" href="image/logo.webp">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://forexlyglobal.vercel.app/">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+
+    <meta property="og:title" content="Global Currency Converter | Live Exchange Rates">
+
+    <meta
+        property="og:description"
+        content="Convert over 160 international currencies with our Global Currency Converter. Get exchange rates and calculate currency conversions easily."
+    >
+
+    <meta property="og:url" content="https://forexlyglobal.vercel.app/">
+
+    <meta property="og:site_name" content="Global Currency Converter">
+
+    <meta
+        property="og:image"
+        content="https://forexlyglobal.vercel.app/image/preview.png"
+    >
+
+    <meta property="og:image:alt" content="Global Currency Converter">
+
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="https://forexlyglobal.vercel.app/image/preview.png">
+
+    <meta name="twitter:title" content="Global Currency Converter">
+
+    <meta
+        name="twitter:description"
+        content="Convert more than 160 international currencies using exchange rate data."
+    >
+
+    <meta
+        name="twitter:image"
+        content="https://forexlyglobal.vercel.app/image/preview.png"
+    >
+
+    <!-- Browser Compatibility -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+    <!-- font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-style.css">
+
+    <!-- faq -schema  -->
+     <script src="js/faq-schema.js"></script>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+
+    <header class="main-header">
+        <div class="container">
+
+            <div class="header-title">
+
+                <div class="logo">
+                    <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                </div>
+
+                <div class="title">
+                    <h1>
+                        Global <span>Currency Converter</span>
+                    </h1>
+                </div>
+
+            </div>
+
+            <div class="header-actions">
+
+                <nav class="main-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#converter">Converter</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Theme Toggle -->
+                <button
+                    type="button"
+                    class="toggle"
+                    id="toggle-theme"
+                    aria-label="Toggle theme"
+                >
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                </button>
+
+                <!-- Mobile Menu Toggle -->
+                <button
+                    type="button"
+                    class="toggle"
+                    id="toggle-menu"
+                    aria-label="Toggle menu"
+                    aria-expanded="false"
+                >
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <div class="space-bar"></div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="about">
+
+            <div class="hero-icon" aria-hidden="true">
+                ＄ ⇄ €
+            </div>
+
+            <div>
+                <h2>Global Currency Converter</h2>
+
+                <p>
+                    Convert currencies from around the world using live
+                    exchange rates. Choose from more than 160 international
+                    currencies, enter an amount, and get your conversion
+                    instantly.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- ==================== CURRENCY CONVERTER ==================== -->
+
+        <section class="converter" id="converter">
+
+            <div class="converter-heading">
+                <i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>
+                &nbsp; Live Exchange Rate Calculator
+            </div>
+
+            <div class="converter-body">
+
+                <form class="myform">
+
+                    <!-- Amount Input -->
+                    <section class="amount">
+
+                        <p>
+                            <label for="amount">Enter Amount</label>
+                        </p>
+
+                        <input
+                            type="number"
+                            id="amount"
+                            name="amount"
+                            value="1"
+                            min="0"
+                            step="any"
+                            required
+                        >
+
+                    </section>
+
+
+                    <!-- Currency Selection -->
+                    <section class="dropdown">
+
+                        <!-- From Currency -->
+                        <section class="from">
+
+                            <p>From</p>
+
+                            <div class="select-container">
+
+                                <img
+                                    src="https://flagsapi.com/US/flat/64.png"
+                                    alt="United States flag"
+                                    loading="lazy"
+                                >
+
+                                <select
+                                    name="from"
+                                    aria-label="Convert from currency"
+                                >
+                                    <!-- Currency options generated by JavaScript -->
+                                </select>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- Currency Swap Icon -->
+                        <i
+                            class="fa-solid fa-arrow-right-arrow-left"
+                            aria-hidden="true"
+                        ></i>
+
+
+                        <!-- To Currency -->
+                        <section class="to">
+
+                            <p>To</p>
+
+                            <div class="select-container">
+
+                                <img
+                                    src="https://flagsapi.com/IN/flat/64.png"
+                                    alt="India flag"
+                                    loading="lazy"
+                                >
+
+                                <select
+                                    name="to"
+                                    aria-label="Convert to currency"
+                                >
+                                    <!-- Currency options generated by JavaScript -->
+                                </select>
+
+                            </div>
+
+                        </section>
+
+                    </section>
+
+
+                    <!-- Exchange Rate Message -->
+                    <div class="msg" aria-live="polite">
+                        <span>1 USD = 80 INR</span>
+                    </div>
+
+
+                    <!-- Action Buttons -->
+                    <button type="button" id="submit">
+                        Get Exchange Rate
+                    </button>
+
+                    <button type="reset" id="reset">
+                        Reset
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="footer">
+
+        <!-- SEO Description -->
+        <section class="footer-seo">
+
+            <h2>Global Currency Converter</h2>
+
+            <p>
+                This global currency converter supports over 160 world
+                currencies, including USD, INR, EUR, GBP, JPY, AED, AUD,
+                CAD, and more. It provides currency conversion using
+                exchange rate data and works across different devices.
+            </p>
+
+        </section>
+
+
+        <!-- Project Links -->
+        <section class="footer-project-link">
+
+            <h2>Projects</h2>
+
+            <ul>
+
+                <li>
+                    <a
+                        href="https://my-portfolio-dun-one-65.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fas fa-link" aria-hidden="true"></i>
+                        My Portfolio
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://atmsimulatorsystem.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fas fa-link" aria-hidden="true"></i>
+                        ATM Simulator System
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://kickoff-smoky.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fas fa-link" aria-hidden="true"></i>
+                        Town Guide Website
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fas fa-link" aria-hidden="true"></i>
+                        Currency Converter
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Social Links -->
+        <section class="footer-social-link">
+
+            <h2>Connect With Me</h2>
+
+            <ul>
+
+                <li>
+                    <a
+                        href="https://github.com/TScom-dew/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                        GitHub
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://www.linkedin.com/in/ashlok-kumar-998693379/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        LinkedIn
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://x.com/AshlokK29808"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fab fa-x-twitter" aria-hidden="true"></i>
+                        Twitter / X
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Legal Information -->
+        <section class="legal-section">
+
+            <h2>Legal</h2>
+
+            <p>
+                Privacy Policy.
+                <a href="privacyPolicy.html" target="_blank">
+                    Learn more
+                </a>
+            </p>
+
+            <p>
+                Terms & Conditions.
+                <a href="termsConditions.html" target="_blank">
+                    Learn more
+                </a>
+            </p>
+
+            <p>
+                If you have any questions regarding this website or
+                its privacy policy, you may contact the website owner
+                through the official portfolio page.
+            </p>
+
+        </section>
+
+
+        <!-- Copyright and Update Information -->
+        <section class="greeting">
+
+            <p>
+                <strong>Last updated:</strong> December 2026
+            </p>
+
+            <p>
+                &copy; 2026 Ashlok Kumar. All rights reserved.
+            </p>
+
+            <p>
+                Made with ❤️ and protected by copyright.
+            </p>
+
+        </section>
+
+    </footer>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script src="js/codes.js"></script>
+    <script src="js/index.js"></script>
+     <script src="js/menu-toggle.js"></script>
+     <script src="js/theme-toggle.js"></script>
+
+</body>
+</html>
